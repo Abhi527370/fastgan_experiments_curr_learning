@@ -1,0 +1,30 @@
+# Virtual environment
+venv_fastgan/
+venv*/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Dataset folders
+*/data/
+
+# Large model/checkpoint files
+*.pt
+*.pth
+*.ckpt
+*/checkpoints/
+
+# Logs
+*.log
+runs/
+wandb/
+
+# OS files
+.DS_Store
